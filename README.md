@@ -3,7 +3,7 @@
 * **Estudiante:** Jean Heriberto Alvarez Sierra
 * **Matrícula:** 2024-2412
 * **Asignatura:** Seguridad de Redes
-* **Video de demostración en vivo:**  https://youtu.be/4kqThB5mTNU
+* **Video de demostración en vivo:** [Ver demostración en YouTube](https://youtu.be/4kqThB5mTNU)
 
 ---
 
@@ -54,6 +54,9 @@ La topología implementada en PNETLab sigue un diseño jerárquico que conecta l
 | 10.24.50.10 | | 10.24.60.10 | | 10.24.60.11 | | 10.24.99.10 |
 |   (DHCP)    | |   (DHCP)    | |   (DHCP)    | |   (DHCP)    |
 +-------------+ +-------------+ +-------------+ +-------------+
+```
+
+---
 
 ## 3. Tabla de Direccionamiento IP
 
@@ -87,40 +90,40 @@ El esquema de direccionamiento IPv4 está basado en la matrícula **2024-2412** 
 
 ### Objetivo 1: Topología e Identidad de Equipos
 
-<img src="IMG/Topologia en Pnetlab.png" alt="Topología en PNETLab" width="800">
+<img src="Practica%20Final/IMG/Topologia%20en%20Pnetlab.png" alt="Topología en PNETLab" width="800">
 
-<img src="IMG/Status Fortigate.png" alt="Dashboard Status FortiGate" width="800">
+<img src="Practica%20Final/IMG/Status%20Fortigate.png" alt="Dashboard Status FortiGate" width="800">
 
 ### Objetivo 2: VLANs, Enlace Troncal, Subinterfaces y Concesiones DHCP
 
-<img src="IMG/Network Interfaces Fortigate.png" alt="Subinterfaces VLAN en FortiGate" width="800">
+<img src="Practica%20Final/IMG/Network%20Interfaces%20Fortigate.png" alt="Subinterfaces VLAN en FortiGate" width="800">
 
-<img src="IMG/Dashboard Network DHCP Fortigate.png" alt="Concesiones DHCP activas" width="800">
+<img src="Practica%20Final/IMG/Dashboard%20Network%20DHCP%20Fortigate.png" alt="Concesiones DHCP activas" width="800">
 
-<img src="IMG/Vlan Brief, Interfaces Trunk, INterfaces Gi02 switchport y Gi03 Switch.png" alt="VLANs, Trunk y Puertos Protegidos en Switch" width="800">
+<img src="Practica%20Final/IMG/Vlan%20Brief,%20Interfaces%20Trunk,%20INterfaces%20Gi02%20switchport%20y%20Gi03%20Switch.png" alt="VLANs, Trunk y Puertos Protegidos en Switch" width="800">
 
 ### Objetivo 3: Políticas de Firewall y Aislamiento de Invitados
 
-<img src="IMG/Policy & objects Firewall policy Fortigate.png" alt="Políticas de Firewall en FortiGate" width="800">
+<img src="Practica%20Final/IMG/Policy%20&%20objects%20Firewall%20policy%20Fortigate.png" alt="Políticas de Firewall en FortiGate" width="800">
 
-<img src="IMG/Ubuntu Desktop 1- Vlan 50- Empleados.png" alt="Pruebas en Ubuntu Desktop 1 VLAN 50" width="800">
+<img src="Practica%20Final/IMG/Ubuntu%20Desktop%201-%20Vlan%2050-%20Empleados.png" alt="Pruebas en Ubuntu Desktop 1 VLAN 50" width="800">
 
-<img src="IMG/Ubuntu Desktop 2 Vlan 60.png" alt="Pruebas de aislamiento en Ubuntu Desktop 2 VLAN 60" width="800">
+<img src="Practica%20Final/IMG/Ubuntu%20Desktop%202%20Vlan%2060.png" alt="Pruebas de aislamiento en Ubuntu Desktop 2 VLAN 60" width="800">
 
-<img src="IMG/Ubuntu Desktop 3 Vlan 60.png" alt="Pruebas de aislamiento en Ubuntu Desktop 3 VLAN 60" width="800">
+<img src="Practica%20Final/IMG/Ubuntu%20Desktop%203%20Vlan%2060.png" alt="Pruebas de aislamiento en Ubuntu Desktop 3 VLAN 60" width="800">
 
 ### Objetivo 4: Límite de Ancho de Banda (Traffic Shaping) y Horario
 
-<img src="IMG/Policy & Objects Trafic Shapers Fortigate.png" alt="Perfil Traffic Shaper 2 Mbps" width="800">
+<img src="Practica%20Final/IMG/Policy%20&%20Objects%20Trafic%20Shapers%20Fortigate.png" alt="Perfil Traffic Shaper 2 Mbps" width="800">
 
-<img src="IMG/Traffic Shaping Policies.png" alt="Política Traffic Shaping aplicada a VLAN 60" width="800">
+<img src="Practica%20Final/IMG/Traffic%20Shaping%20Policies.png" alt="Política Traffic Shaping aplicada a VLAN 60" width="800">
 
-<img src="IMG/Policy & Objects Schedules Fortigate.png" alt="Horario recurrente en FortiGate" width="800">
+<img src="Practica%20Final/IMG/Policy%20&%20Objects%20Schedules%20Fortigate.png" alt="Horario recurrente en FortiGate" width="800">
 
 ### Objetivo 5: Gestión Aislada en VLAN 99 (Trusted Hosts y SSH con ACL)
 
-<img src="IMG/System Administrators Fortigate.png" alt="Trusted Hosts en FortiGate" width="800">
+<img src="Practica%20Final/IMG/System%20Administrators%20Fortigate.png" alt="Trusted Hosts en FortiGate" width="800">
 
-<img src="IMG/Access-lists y transport input ssh Switch.png" alt="SSHv2 y ACL 99 en Switch" width="800">
+<img src="Practica%20Final/IMG/Access-lists%20y%20transport%20input%20ssh%20Switch.png" alt="SSHv2 y ACL 99 en Switch" width="800">
 
-<img src="IMG/Ubuntu Desktop 4 Vlan 99- Administracion.png" alt="Acceso administrativo exitoso desde VLAN 99" width="800">
+<img src="Practica%20Final/IMG/Ubuntu%20Desktop%204%20Vlan%2099-%20Administracion.png" alt="Acceso administrativo exitoso desde VLAN 99" width="800">
