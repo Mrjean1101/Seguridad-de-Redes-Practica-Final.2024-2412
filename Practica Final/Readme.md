@@ -124,4 +124,3 @@ El esquema de direccionamiento IPv4 está basado en la matrícula **2024-2412** 
 <img src="IMG/Access-lists y transport input ssh Switch.png" alt="SSHv2 y ACL 99 en Switch" width="800">
 
 <img src="IMG/Ubuntu Desktop 4 Vlan 99- Administracion.png" alt="Acceso administrativo exitoso desde VLAN 99" width="800">
-````[cite: 33, 36]
